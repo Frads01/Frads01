@@ -37,12 +37,11 @@ My main interests and focus areas:
 - 🎵 **Audio Elaboration & Signal Processing**
 - 🤖 **Machine Learning applied to Vision and Multimedia**
 
-*Currently completing a Master's thesis on evaluating cognitive states in XR environments through active and passive brain-computer interfaces.*
-
 ---
 
 ## 🚀 Featured Projects
 
+- [🧠 Cognitive State Analysis in XR via BCIs [THESIS PROJECT]](#xr-bci-thesis)
 - [👀 Geometric and Neural Facial Verification](#facial-verification)
 - [🚗 DriveAcademyVR: A VR Driving School Simulator](#driveacademyvr)
 - [🎵 Song Noise Reduction Without Clean Training Data](#noise-reduction)
@@ -53,6 +52,30 @@ My main interests and focus areas:
 - [📚 TaskLass: A Web Platform for School Assignments](#tasklass)
 - [↔️ Low-Latency Multi-Platform Screen-Casting](#screen-casting)
 - [🧱 Embedded Quoridor on ARM Cortex-M3](#quoridor)
+
+---
+
+<a id="xr-bci-thesis"></a>
+### 🧠 Cognitive State Analysis in XR via BCIs [THESIS PROJECT]
+
+<p>
+  <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/EEG_%2F_BCI-3399FF?logoColor=white" alt="EEG / BCI">
+</p>
+
+Master's thesis focused on designing and developing a system to estimate user cognitive states within Extended Reality (XR) environments using commercial EEG-based Brain-Computer Interface (BCI) devices. 
+
+Following an analysis of state-of-the-art EEG/BCI technologies and key neurophysiological markers, the project implements an immersive interactive application integrating two complementary BCI paradigms. The acquired EEG signals are subsequently analyzed to evaluate the user's cognitive state, establishing an experimental foundation for adaptive interfaces, training, and human-computer interaction.
+
+- **Active BCI (NextMind):** Serves as a direct control channel within the interactive XR experience.
+- **Passive BCI (Emotiv MN8):** Unobtrusively records EEG signals during user interaction without altering application behavior, enabling offline cognitive state assessment.
+
+<p align="center">
+  <img src="imgs/fix_test_img.jpg" alt="Setup Example" width="100%" style="border-radius: 8px;" />
+  <img src="imgs/emopro.png" alt="Emotiv PRO" width="100%" style="border-radius: 8px;" />
+  <img src="imgs/hubcustom_assembleC.png" alt="Game Example" width="100%" style="border-radius: 8px;" />
+</p>
 
 ---
 
