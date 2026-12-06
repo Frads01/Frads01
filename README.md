@@ -74,9 +74,7 @@ Following an analysis of state-of-the-art EEG/BCI technologies and key neurophys
 - **Passive BCI (Emotiv MN8):** Unobtrusively records EEG signals during user interaction without altering application behavior, enabling offline cognitive state assessment.
 
 <p align="center">
-  <img src="imgs/fix_test_img.jpg" alt="Setup Example" width="33%" style="border-radius: 8px;" />
-  <img src="imgs/emopro.png" alt="Emotiv PRO" width="33%" style="border-radius: 8px;" />
-  <img src="imgs/hubcustom_assembleC.png" alt="Game Example" width="33%" style="border-radius: 8px;" />
+  <img src="imgs/emopro.png" alt="Thesis Setup" width="100%" style="border-radius: 8px;" />
 </p>
 
 ---
