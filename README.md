@@ -37,11 +37,13 @@ My main interests and focus areas:
 - 🎵 **Audio Elaboration & Signal Processing**
 - 🤖 **Machine Learning applied to Vision and Multimedia**
 
+My master thesis project: **Cognitive state assessment in extended reality environments using active and passive brain-computer interfaces** ([shown below](#xr-bci-thesis))
+
 ---
 
 ## 🚀 Featured Projects
 
-- [🧠 Cognitive State Analysis in XR via BCIs [THESIS PROJECT]](#xr-bci-thesis)
+- [🧠 Cognitive State Analysis in XR via BCIs](#xr-bci-thesis)
 - [👀 Geometric and Neural Facial Verification](#facial-verification)
 - [🚗 DriveAcademyVR: A VR Driving School Simulator](#driveacademyvr)
 - [🎵 Song Noise Reduction Without Clean Training Data](#noise-reduction)
@@ -56,12 +58,12 @@ My main interests and focus areas:
 ---
 
 <a id="xr-bci-thesis"></a>
-### 🧠 Cognitive State Analysis in XR via BCIs [THESIS PROJECT]
+### 🧠 Cognitive State Analysis in XR via BCIs
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/EEG_%2F_BCI-3399FF?logoColor=white" alt="EEG / BCI">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
 </p>
 
 Master's thesis focused on designing and developing a system to estimate user cognitive states within Extended Reality (XR) environments using commercial EEG-based Brain-Computer Interface (BCI) devices. 
