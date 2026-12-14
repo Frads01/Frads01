@@ -37,13 +37,9 @@ My main interests and focus areas:
 - 🎵 **Audio Elaboration & Signal Processing**
 - 🤖 **Machine Learning applied to Vision and Multimedia**
 
-My master thesis project: **Cognitive state assessment in extended reality environments using active and passive brain-computer interfaces** ([shown below](#xr-bci-thesis))
-
----
-
 ## 🚀 Featured Projects
 
-- [🧠 Cognitive State Analysis in XR via BCIs](#xr-bci-thesis)
+- [🧠 [THESIS PROJECT] Cognitive State Analysis in XR via BCIs](#xr-bci-thesis)
 - [👀 Geometric and Neural Facial Verification](#facial-verification)
 - [🚗 DriveAcademyVR: A VR Driving School Simulator](#driveacademyvr)
 - [🎵 Song Noise Reduction Without Clean Training Data](#noise-reduction)
@@ -58,7 +54,7 @@ My master thesis project: **Cognitive state assessment in extended reality envir
 ---
 
 <a id="xr-bci-thesis"></a>
-### 🧠 Cognitive State Analysis in XR via BCIs
+### 🧠 [THESIS PROJECT] Cognitive State Analysis in XR via BCIs
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
