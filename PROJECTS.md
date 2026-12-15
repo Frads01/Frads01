@@ -3,31 +3,30 @@
 Here's a selection of projects I've built independently and with teammates during my studies at PoliTO.
 
 <a id="xr-bci-thesis"></a>
-> [!WARN]
-> <details>
-> <summary><strong>🧠 Cognitive State Analysis in XR via BCIs — Master's Thesis</strong></summary>
->
-> <p>
->   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
->   <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
->   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-> </p>
->
-> For my Master's thesis, I designed and developed a system to study users' cognitive states in Extended Reality (XR) using commercial EEG-based Brain-Computer Interface (BCI) devices.
->
-> After reviewing EEG/BCI technologies and relevant neurophysiological markers, I built an immersive application that brings together two complementary BCI paradigms. It uses EEG recordings to support cognitive-state analysis and explore future applications in adaptive interfaces, training, and human-computer interaction.
->
-> - **Active BCI (NextMind):** Lets users interact directly with the XR experience.
-> - **Passive BCI (Emotiv MN8):** Records EEG signals during interaction without changing the experience, enabling offline analysis.
->
-> <p align="center">
->   <img src="imgs/emopro.png" alt="Thesis Setup" width="100%" style="border-radius: 8px;" />
-> </p>
-> </details>
+<details>
+<summary><h3>🧠 Cognitive State Analysis in XR via BCIs — Master's Thesis</h3></summary>
+
+<p>
+  <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+</p>
+
+For my Master's thesis, I designed and developed a system to study users' cognitive states in Extended Reality (XR) using commercial EEG-based Brain-Computer Interface (BCI) devices.
+
+After reviewing EEG/BCI technologies and relevant neurophysiological markers, I built an immersive application that brings together two complementary BCI paradigms. It uses EEG recordings to support cognitive-state analysis and explore future applications in adaptive interfaces, training, and human-computer interaction.
+
+- **Active BCI (NextMind):** Lets users interact directly with the XR experience.
+- **Passive BCI (Emotiv MN8):** Records EEG signals during interaction without changing the experience, enabling offline analysis.
+
+<p align="center">
+  <img src="imgs/emopro.png" alt="Thesis Setup" width="100%" style="border-radius: 8px;" />
+</p>
+</details>
 
 <a id="facial-verification"></a>
 <details>
-<summary><strong>👀 Geometric and Neural Facial Verification</strong> <a href="https://github.com/SalvatoreGiugliano98/FaceVerification"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><h3>👀 Geometric and Neural Facial Verification <a href="https://github.com/SalvatoreGiugliano98/FaceVerification"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -52,7 +51,7 @@ The app includes real-time face detection, a 3D facial viewer, side-by-side test
 
 <a id="driveacademyvr"></a>
 <details>
-<summary><strong>🚗 DriveAcademyVR: A VR Driving School Simulator</strong> <a href="https://github.com/SalvatoreGiugliano98/DriveAcademyVR"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://frads01.itch.io/drive-academy"><img src="https://img.shields.io/badge/-FA5C5C?logo=itch.io&logoColor=white" alt="itch.io"></a></summary>
+<summary><h3>🚗 DriveAcademyVR: A VR Driving School Simulator <a href="https://github.com/SalvatoreGiugliano98/DriveAcademyVR"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://frads01.itch.io/drive-academy"><img src="https://img.shields.io/badge/-FA5C5C?logo=itch.io&logoColor=white" alt="itch.io"></a></h3></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -75,7 +74,7 @@ We paired realistic vehicle physics with an interactive cockpit, where users ope
 
 <a id="noise-reduction"></a>
 <details>
-<summary><strong>🎵 Song Noise Reduction Without Clean Training Data</strong> <a href="https://github.com/Frads01/mlvm-noise-remover"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><h3>🎵 Song Noise Reduction Without Clean Training Data <a href="https://github.com/Frads01/mlvm-noise-remover"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -99,7 +98,7 @@ Following the **Noise2Noise** approach, we trained the network on pairs of noisy
 
 <a id="canoa-slalom"></a>
 <details>
-<summary><strong>📹 Canoe Slalom Video Analytics</strong> <a href="https://github.com/Frads01/ipcv-canoa"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><h3>📹 Canoe Slalom Video Analytics <a href="https://github.com/Frads01/ipcv-canoa"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -121,7 +120,7 @@ For the Image Processing and Computer Vision course at Politecnico di Torino, we
 
 <a id="computer-animation"></a>
 <details>
-<summary><strong>🚶‍➡️ 3D Computer Animation with Blender</strong> <a href="https://youtu.be/uH2S92eg6BA"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></summary>
+<summary><h3>🚶‍➡️ 3D Computer Animation with Blender <a href="https://youtu.be/uH2S92eg6BA"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></h3></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white" alt="Blender">
@@ -143,7 +142,7 @@ We translated the choreography into a stylized, rhythmic performance across an i
 
 <a id="museum-adventure"></a>
 <details>
-<summary><strong>🏛️ My Museum Adventure: A Gamified Museum Guide</strong> <a href="https://github.com/SalvatoreGiugliano98/my-museum-adventure-main"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><h3>🏛️ My Museum Adventure: A Gamified Museum Guide <a href="https://github.com/SalvatoreGiugliano98/my-museum-adventure-main"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
@@ -167,7 +166,7 @@ Visitors choose an Adventure, Fantasy, or Sci-Fi storyline, then solve riddles t
 
 <a id="computer-graphics"></a>
 <details>
-<summary><strong>🕹️ 3D Modeling and Interactive Graphics Application</strong> <a href="https://github.com/SalvatoreGiugliano98/Computer-Graphics"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=jf31dyR1mW0"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></summary>
+<summary><h3>🕹️ 3D Modeling and Interactive Graphics Application <a href="https://github.com/SalvatoreGiugliano98/Computer-Graphics"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=jf31dyR1mW0"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></h3></summary>
 
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white" alt="C++">
@@ -192,7 +191,7 @@ The project combines a real-time OpenGL game with a detailed Blender scene featu
 
 <a id="tasklass"></a>
 <details>
-<summary><strong>📚 TaskLass: A Web Platform for School Assignments</strong> <a href="https://github.com/Frads01/progetto-webapp1"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><h3>📚 TaskLass: A Web Platform for School Assignments <a href="https://github.com/Frads01/progetto-webapp1"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
 
 <p>
   <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React">
@@ -216,7 +215,7 @@ For Web Applications 1, I built **TaskLass**, a full-stack platform that brings 
 
 <a id="screen-casting"></a>
 <details>
-<summary><strong>↔️ Low-Latency Multi-Platform Screen-Casting</strong> <a href="https://github.com/Frads01/pds-screencast"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><h3>↔️ Low-Latency Multi-Platform Screen-Casting <a href="https://github.com/Frads01/pds-screencast"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
@@ -234,7 +233,7 @@ For the System Programming course at Politecnico di Torino, I built a cross-plat
 
 <a id="quoridor"></a>
 <details>
-<summary><strong>🧱 Embedded Quoridor on ARM Cortex-M3</strong> <a href="https://github.com/Frads01/ase-quoridor"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><h3>🧱 Embedded Quoridor on ARM Cortex-M3 <a href="https://github.com/Frads01/ase-quoridor"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
 
 <p>
   <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white" alt="C">
