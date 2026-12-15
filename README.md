@@ -23,9 +23,9 @@
 
 <div>
 
-## ℹ️ About me!
+## About me!
 
-I'm a Master's student in Computer Engineering at **Politecnico di Torino**, specializing in **Computer Graphics & Multimedia**.
+Hi! I'm a Master's student in Computer Engineering at **Politecnico di Torino**, specializing in **Computer Graphics & Multimedia**.
 
 ### ✨ Areas I'm curious about
 
@@ -40,7 +40,9 @@ I'm a Master's student in Computer Engineering at **Politecnico di Torino**, spe
 - **MSc in Computer Engineering — Computer Graphics & Multimedia**, *Politecnico di Torino (2023 – 2026)*
 - **BSc in Computer Engineering**, *Politecnico di Torino (2020 – 2023)*
 
-## 🚀 Featured Projects
+## 🚀 Projects
+
+Here are a few projects I've contributed to:
 
 - **🧠 Cognitive State Analysis in XR — Master's Thesis:** An exploration of cognitive states in immersive experiences.
 - **🚗 DriveAcademyVR:** A virtual driving experience designed to make practice engaging.
