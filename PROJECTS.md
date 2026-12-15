@@ -3,27 +3,26 @@
 Here's a selection of projects I've built independently and with teammates during my studies at PoliTO.
 
 <a id="xr-bci-thesis"></a>
-> [!WARN]
-> <details>
-> <summary><strong>🧠 Cognitive State Analysis in XR via BCIs — Master's Thesis</strong></summary>
->
-> <p>
->   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
->   <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
->   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-> </p>
->
-> For my Master's thesis, I designed and developed a system to study users' cognitive states in Extended Reality (XR) using commercial EEG-based Brain-Computer Interface (BCI) devices.
->
-> After reviewing EEG/BCI technologies and relevant neurophysiological markers, I built an immersive application that brings together two complementary BCI paradigms. It uses EEG recordings to support cognitive-state analysis and explore future applications in adaptive interfaces, training, and human-computer interaction.
->
-> - **Active BCI (NextMind):** Lets users interact directly with the XR experience.
-> - **Passive BCI (Emotiv MN8):** Records EEG signals during interaction without changing the experience, enabling offline analysis.
->
-> <p align="center">
->   <img src="imgs/emopro.png" alt="Thesis Setup" width="100%" style="border-radius: 8px;" />
-> </p>
-> </details>
+<details>
+<summary><strong>🧠 Cognitive State Analysis in XR via BCIs — Master's Thesis</strong></summary>
+
+<p>
+  <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+</p>
+
+For my Master's thesis, I designed and developed a system to study users' cognitive states in Extended Reality (XR) using commercial EEG-based Brain-Computer Interface (BCI) devices.
+
+After reviewing EEG/BCI technologies and relevant neurophysiological markers, I built an immersive application that brings together two complementary BCI paradigms. It uses EEG recordings to support cognitive-state analysis and explore future applications in adaptive interfaces, training, and human-computer interaction.
+
+- **Active BCI (NextMind):** Lets users interact directly with the XR experience.
+- **Passive BCI (Emotiv MN8):** Records EEG signals during interaction without changing the experience, enabling offline analysis.
+
+<p align="center">
+  <img src="imgs/emopro.png" alt="Thesis Setup" width="100%" style="border-radius: 8px;" />
+</p>
+</details>
 
 <a id="facial-verification"></a>
 <details>
