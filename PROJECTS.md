@@ -1,31 +1,29 @@
 # 🚀 Featured Projects
 
-Here's a selection of projects I've built independently and with teammates during my studies @PoliTO.
+Here's a selection of projects I've built independently and with teammates during my studies at PoliTO.
 
 <a id="xr-bci-thesis"></a>
-<details>
-<summary><strong>🧠 Cognitive State Analysis in XR via BCIs — Master's Thesis</strong></summary>
-
-<p>
-  <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
-  <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-</p>
-
-For my Master's thesis, I designed and developed a system to study users' cognitive states in Extended Reality (XR) using commercial EEG-based Brain-Computer Interface (BCI) devices.
-
-After reviewing EEG/BCI technologies and relevant neurophysiological markers, I built an immersive application that brings together two complementary BCI paradigms. It uses EEG recordings to support cognitive-state analysis and explore future applications in adaptive interfaces, training, and human-computer interaction.
-
-- **Active BCI (NextMind):** Lets users interact directly with the XR experience.
-- **Passive BCI (Emotiv MN8):** Records EEG signals during interaction without changing the experience, enabling offline analysis.
-
-<p align="center">
-  <img src="imgs/emopro.png" alt="Thesis Setup" width="100%" style="border-radius: 8px;" />
-</p>
-
----
-
-</details>
+> [!WARN]
+> <details>
+> <summary><strong>🧠 Cognitive State Analysis in XR via BCIs — Master's Thesis</strong></summary>
+>
+> <p>
+>   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
+>   <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
+>   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+> </p>
+>
+> For my Master's thesis, I designed and developed a system to study users' cognitive states in Extended Reality (XR) using commercial EEG-based Brain-Computer Interface (BCI) devices.
+>
+> After reviewing EEG/BCI technologies and relevant neurophysiological markers, I built an immersive application that brings together two complementary BCI paradigms. It uses EEG recordings to support cognitive-state analysis and explore future applications in adaptive interfaces, training, and human-computer interaction.
+>
+> - **Active BCI (NextMind):** Lets users interact directly with the XR experience.
+> - **Passive BCI (Emotiv MN8):** Records EEG signals during interaction without changing the experience, enabling offline analysis.
+>
+> <p align="center">
+>   <img src="imgs/emopro.png" alt="Thesis Setup" width="100%" style="border-radius: 8px;" />
+> </p>
+> </details>
 
 <a id="facial-verification"></a>
 <details>
@@ -84,9 +82,9 @@ We paired realistic vehicle physics with an interactive cockpit, where users ope
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
 </p>
 
-I built a deep-learning pipeline for denoising music without clean training targets, using a 20-layer Deep Complex U-Net (**DCUNet-20**).
+We built a deep-learning pipeline for denoising music without clean training targets, using a 20-layer Deep Complex U-Net (**DCUNet-20**).
 
-Following the **Noise2Noise** approach, I trained the network on pairs of noisy signals made by mixing MUSDB18 tracks with environmental and Gaussian sounds from UrbanSound8K. Processing complex-valued Short-Time Fourier Transform (STFT) spectrograms preserves both magnitude and phase.
+Following the **Noise2Noise** approach, we trained the network on pairs of noisy signals made by mixing MUSDB18 tracks with environmental and Gaussian sounds from UrbanSound8K. Processing complex-valued Short-Time Fourier Transform (STFT) spectrograms preserves both magnitude and phase.
 
 - **Technical highlights:** Complex convolutions and batch normalization, Rayleigh-based complex weight initialization, and optimization with Weighted Signal-to-Distortion Ratio (WSDR) loss.
 - **Result:** An average Signal-to-Noise Ratio (SNR) improvement of **+7.54 dB**, outperforming speech-oriented baseline models on musical signals.
@@ -108,7 +106,7 @@ Following the **Noise2Noise** approach, I trained the network on pairs of noisy 
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV">
 </p>
 
-For the Image Processing and Computer Vision course at Politecnico di Torino, I built a Python and OpenCV system to analyze canoe slalom footage. It tracks the canoe and detects gates in challenging video, including scenes with water reflections and camera movement.
+For the Image Processing and Computer Vision course at Politecnico di Torino, we built a Python and OpenCV system to analyze canoe slalom footage. It tracks the canoe and detects gates in challenging video, including scenes with water reflections and camera movement.
 
 - **What it does:** Detects and segments gates, tracks the athlete and boat, and automatically evaluates gate touches and misses.
 - **Techniques:** Morphological operations, contour detection, and optical flow, with attention to efficient frame processing.
@@ -129,9 +127,9 @@ For the Image Processing and Computer Vision course at Politecnico di Torino, I 
   <img src="https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white" alt="Blender">
 </p>
 
-I created a 3D character animation in Blender, inspired by the crane-worker sequence in the [McVitie's "Sweeter Together" TV advert](https://www.youtube.com/watch?v=mSGbiOETgxA).
+We created a 3D character animation in Blender, inspired by the crane-worker sequence in the [McVitie's "Sweeter Together" TV advert](https://www.youtube.com/watch?v=mSGbiOETgxA).
 
-I translated the choreography into a stylized, rhythmic performance across an industrial crane. The animation features a custom skeletal rig with inverse kinematics (IK) for precise footwork, expressive weight shifts and secondary motion, reactive props, and warm sunset lighting.
+We translated the choreography into a stylized, rhythmic performance across an industrial crane. The animation features a custom skeletal rig with inverse kinematics (IK) for precise footwork, expressive weight shifts and secondary motion, reactive props, and warm sunset lighting.
 
 <p align="center">
   <img src="imgs/clip1.gif" alt="Clip 1" width="32%" style="border-radius: 8px;" />
@@ -202,7 +200,7 @@ The project combines a real-time OpenGL game with a detailed Blender scene featu
   <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" alt="Express">
 </p>
 
-For Web Applications 1, we built **TaskLass**, a full-stack platform that brings assignment creation, submissions, and grading online.
+For Web Applications 1, I built **TaskLass**, a full-stack platform that brings assignment creation, submissions, and grading online.
 
 - **For teachers and students:** Teachers create assignments for groups and grade submissions; students complete work and track their server-calculated GPA.
 - **Architecture:** A React and React Router frontend backed by a Node.js/Express service with authenticated REST APIs and session management.
@@ -225,7 +223,7 @@ For Web Applications 1, we built **TaskLass**, a full-stack platform that brings
   <img src="https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white" alt="FFmpeg">
 </p>
 
-For the System Programming course at Politecnico di Torino, we built a cross-platform Rust app for low-latency screen sharing over IPv4 multicast on Windows, macOS, and Linux. Its desktop interface is built with `egui`.
+For the System Programming course at Politecnico di Torino, I built a cross-platform Rust app for low-latency screen sharing over IPv4 multicast on Windows, macOS, and Linux. Its desktop interface is built with `egui`.
 
 - **Sender:** Choose an IP address, port, and monitor, then pause or stop sharing, blank the screen, draw annotations, or share a selected region using keyboard shortcuts. The app also handles monitor disconnections.
 - **Receiver:** Join a multicast session, leave when finished, or record the stream with FFmpeg.

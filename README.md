@@ -42,12 +42,10 @@ I'm a Master's student in Computer Engineering at **Politecnico di Torino**, spe
 
 ## 🚀 Featured Projects
 
-Here are a few highlights from my work across XR, computer vision, audio, and interactive applications.
-
-- **🧠 Cognitive State Analysis in XR via BCIs — Master's Thesis:** I developed an XR experience combining active and passive EEG-based brain-computer interfaces to explore users' cognitive states. [See more...](PROJECTS.md#xr-bci-thesis)
-- **🚗 DriveAcademyVR:** A Meta Quest 3 driving simulator with an interactive cockpit, realistic vehicle physics, and real-time feedback. [See more...](PROJECTS.md#driveacademyvr)
-- **🎵 Music Noise Reduction:** A deep-learning pipeline that denoises music without clean training data, achieving a **+7.54 dB** average SNR improvement. [See more...](PROJECTS.md#noise-reduction)
-- **👀 Facial Verification:** An iOS app comparing geometric and neural approaches to facial verification, with more than 100 evaluation tests. [See more...](PROJECTS.md#facial-verification)
+- **🧠 Cognitive State Analysis in XR — Master's Thesis:** An exploration of cognitive states in immersive experiences. [See project →](PROJECTS.md#xr-bci-thesis)
+- **🚗 DriveAcademyVR:** A virtual driving experience designed to make practice engaging. [See project →](PROJECTS.md#driveacademyvr)
+- **🎵 Music Noise Reduction:** A project exploring ways to make music sound clearer. [See project →](PROJECTS.md#noise-reduction)
+- **🕹️ 3D Modeling and Interactive Graphics:** An interactive 3D application that brings a modeled scene and game together. [See project →](PROJECTS.md#computer-graphics)
 
 <p align="center">
   <a href="PROJECTS.md"><img src="https://img.shields.io/badge/Explore%20my%20projects-3399FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects"></a>
