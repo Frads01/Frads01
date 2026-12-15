@@ -42,10 +42,10 @@ I'm a Master's student in Computer Engineering at **Politecnico di Torino**, spe
 
 ## 🚀 Featured Projects
 
-- **🧠 Cognitive State Analysis in XR — Master's Thesis:** An exploration of cognitive states in immersive experiences. [See project →](PROJECTS.md#xr-bci-thesis)
-- **🚗 DriveAcademyVR:** A virtual driving experience designed to make practice engaging. [See project →](PROJECTS.md#driveacademyvr)
-- **🎵 Music Noise Reduction:** A project exploring ways to make music sound clearer. [See project →](PROJECTS.md#noise-reduction)
-- **🕹️ 3D Modeling and Interactive Graphics:** An interactive 3D application that brings a modeled scene and game together. [See project →](PROJECTS.md#computer-graphics)
+- **🧠 Cognitive State Analysis in XR — Master's Thesis:** An exploration of cognitive states in immersive experiences.
+- **🚗 DriveAcademyVR:** A virtual driving experience designed to make practice engaging.
+- **🎵 Music Noise Reduction:** A project exploring ways to make music sound clearer.
+- **🕹️ 3D Modeling and Interactive Graphics:** An interactive 3D application that brings a modeled scene and game together.
 
 <p align="center">
   <a href="PROJECTS.md"><img src="https://img.shields.io/badge/Explore%20my%20projects-3399FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects"></a>
