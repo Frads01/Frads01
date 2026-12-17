@@ -23,7 +23,7 @@
 
 <div>
 
-## About Me
+## 🙋🏻‍♂️ About Me
 
 I'm a Master's student in Computer Engineering at **Politecnico di Torino**, specializing in **Computer Graphics & Multimedia**.
 
@@ -40,7 +40,7 @@ I'm a Master's student in Computer Engineering at **Politecnico di Torino**, spe
 - **MSc in Computer Engineering — Computer Graphics & Multimedia**, *Politecnico di Torino (2023 – 2026)*
 - **BSc in Computer Engineering**, *Politecnico di Torino (2020 – 2023)*
 
-## Projects
+## 📝 Projects
 
 Here are some of the projects I've contributed to:
 
