@@ -1,9 +1,9 @@
-# 🚀 Featured Projects
+# Featured Projects
 
-Here are some projects I've developed independently and with teammates during my studies at PoliTO.
+A selection of projects I built during my studies at PoliTO, both independently and in teams. Select a title to expand it.
 
 <details>
-<summary><h4>🧠 Cognitive State Analysis in XR via BCIs — Master's Thesis <a href="https://webthesis.biblio.polito.it/43576/"><img src="https://img.shields.io/badge/-4285F4?logo=Google+Docs&logoColor=white" alt="Polito Thesis Page"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{Cognitive State Analysis in XR via BCIs — Master's Thesis}}$&nbsp; <a href="https://webthesis.biblio.polito.it/43576/"><img src="https://img.shields.io/badge/-4285F4?logo=Google+Docs&logoColor=white" alt="Polito Thesis Page"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -13,10 +13,10 @@ Here are some projects I've developed independently and with teammates during my
 
 For my Master's thesis, I designed and developed a system to study users' cognitive states in Extended Reality (XR) using commercial EEG-based Brain-Computer Interface (BCI) devices.
 
-After reviewing EEG/BCI technologies and relevant neurophysiological markers, I built an immersive application that brings together two complementary BCI paradigms. It uses EEG recordings to support cognitive-state analysis and explore future applications in adaptive interfaces, training, and human-computer interaction.
+After reviewing EEG/BCI technologies and relevant neurophysiological markers, I built an immersive application that brings together two complementary BCI paradigms. The EEG recordings support cognitive-state analysis and help explore future applications in adaptive interfaces, training, and human-computer interaction.
 
 - **Active BCI (NextMind):** Lets users interact directly with the XR experience.
-- **Passive BCI (Emotiv MN8):** Records EEG signals during interaction without changing the experience, enabling offline analysis.
+- **Passive BCI (Emotiv MN8):** Records EEG signals during interaction without changing the experience, for offline analysis.
 
 <p align="center">
   <img src="imgs/emopro.png" alt="Thesis Setup" width="100%" style="border-radius: 8px;" />
@@ -24,7 +24,7 @@ After reviewing EEG/BCI technologies and relevant neurophysiological markers, I 
 </details>
 
 <details>
-<summary><h4>👀 Geometric and Neural Facial Verification <a href="https://github.com/SalvatoreGiugliano98/FaceVerification"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{Geometric and Neural Facial Verification}}$&nbsp; <a href="https://github.com/SalvatoreGiugliano98/FaceVerification"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -46,7 +46,7 @@ The app includes real-time face detection, a 3D facial viewer, side-by-side test
 </details>
 
 <details>
-<summary><h4>🚗 DriveAcademyVR: A VR Driving School Simulator <a href="https://github.com/SalvatoreGiugliano98/DriveAcademyVR"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://frads01.itch.io/drive-academy"><img src="https://img.shields.io/badge/-FA5C5C?logo=itch.io&logoColor=white" alt="itch.io"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{DriveAcademyVR: A VR Driving School Simulator}}$&nbsp; <a href="https://github.com/SalvatoreGiugliano98/DriveAcademyVR"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://frads01.itch.io/drive-academy"><img src="https://img.shields.io/badge/-FA5C5C?logo=itch.io&logoColor=white" alt="itch.io"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -54,9 +54,9 @@ The app includes real-time face detection, a 3D facial viewer, side-by-side test
   <img src="https://img.shields.io/badge/Meta_Quest_3-0081FB?logo=meta&logoColor=white" alt="Meta Quest 3">
 </p>
 
-We developed **Drive Academy VR**, a driving-school simulator for **Meta Quest 3** that gives learners a safe, immersive space to practice driving and traffic rules with real-time voice guidance from a virtual instructor.
+We developed **Drive Academy VR**, a driving-school simulator for **Meta Quest 3**. It gives learners a safe, immersive space to practice driving and traffic rules, with real-time voice guidance from a virtual instructor.
 
-We paired realistic vehicle physics with an interactive cockpit, where users operate the steering wheel, gear shift, indicators, handbrake, and seatbelt. A dashboard-integrated interface supports the experience, while a city environment with traffic and pedestrians lets the app track performance and provide visual, audio, and haptic feedback. An introductory tutorial helps new drivers get started.
+We paired realistic vehicle physics with an interactive cockpit where users operate the steering wheel, gear shift, indicators, handbrake, and seatbelt. An interface built into the dashboard supports the driver. In a city with traffic and pedestrians, the app tracks performance and gives visual, audio, and haptic feedback. An introductory tutorial helps new drivers get started.
 
 <p align="center">
   <img src="imgs/driveacademy_examp.png" alt="DriveAcademyVR Preview 1" width="49%" style="border-radius: 6px;" />
@@ -66,7 +66,7 @@ We paired realistic vehicle physics with an interactive cockpit, where users ope
 </details>
 
 <details>
-<summary><h4>🎵 Song Noise Reduction Without Clean Training Data <a href="https://github.com/Frads01/mlvm-noise-remover"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{Song Noise Reduction Without Clean Training Data}}$&nbsp; <a href="https://github.com/Frads01/mlvm-noise-remover"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -75,7 +75,7 @@ We paired realistic vehicle physics with an interactive cockpit, where users ope
 
 We built a deep-learning pipeline for denoising music without clean training targets, using a 20-layer Deep Complex U-Net (**DCUNet-20**).
 
-Following the **Noise2Noise** approach, we trained the network on pairs of noisy signals made by mixing MUSDB18 tracks with environmental and Gaussian sounds from UrbanSound8K. Processing complex-valued Short-Time Fourier Transform (STFT) spectrograms preserves both magnitude and phase.
+Following the **Noise2Noise** approach, we trained the network on pairs of noisy signals created by mixing MUSDB18 tracks with environmental and Gaussian sounds from UrbanSound8K. Processing complex-valued Short-Time Fourier Transform (STFT) spectrograms preserves both magnitude and phase.
 
 - **Technical highlights:** Complex convolutions and batch normalization, Rayleigh-based complex weight initialization, and optimization with Weighted Signal-to-Distortion Ratio (WSDR) loss.
 - **Result:** An average Signal-to-Noise Ratio (SNR) improvement of **+7.54 dB**, outperforming speech-oriented baseline models on musical signals.
@@ -87,26 +87,26 @@ Following the **Noise2Noise** approach, we trained the network on pairs of noisy
 </details>
 
 <details>
-<summary><h4>📹 Canoe Slalom Video Analytics <a href="https://github.com/Frads01/ipcv-canoa"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{Canoe Slalom Video Analytics}}$&nbsp; <a href="https://github.com/Frads01/ipcv-canoa"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV">
 </p>
 
-For the Image Processing and Computer Vision course at Politecnico di Torino, we built a Python and OpenCV system to analyze canoe slalom footage. It tracks the canoe and detects gates in challenging video, including scenes with water reflections and camera movement.
+For the Image Processing and Computer Vision course at Politecnico di Torino, we built a Python and OpenCV system to analyze canoe slalom footage. It tracks the canoe and detects gates even in challenging footage, such as scenes with water reflections and camera movement.
 
 - **What it does:** Detects and segments gates, tracks the athlete and boat, and automatically evaluates gate touches and misses.
 - **Techniques:** Morphological operations, contour detection, and optical flow, with attention to efficient frame processing.
 
 <p align="center">
-  <img src="imgs/CanoaSlalom.png" alt="Canoa Slalom Preview" width="100%" style="border-radius: 8px;" />
+  <img src="imgs/CanoaSlalom.png" alt="Canoe Slalom Preview" width="100%" style="border-radius: 8px;" />
 </p>
 
 </details>
 
 <details>
-<summary><h4>🚶‍➡️ 3D Computer Animation with Blender <a href="https://youtu.be/uH2S92eg6BA"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{3D Computer Animation with Blender}}$&nbsp; <a href="https://youtu.be/uH2S92eg6BA"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white" alt="Blender">
@@ -114,7 +114,7 @@ For the Image Processing and Computer Vision course at Politecnico di Torino, we
 
 We created a 3D character animation in Blender, inspired by the crane-worker sequence in the [McVitie's "Sweeter Together" TV advert](https://www.youtube.com/watch?v=mSGbiOETgxA).
 
-We translated the choreography into a stylized, rhythmic performance across an industrial crane. The animation features a custom skeletal rig with inverse kinematics (IK) for precise footwork, expressive weight shifts and secondary motion, reactive props, and warm sunset lighting.
+We adapted the choreography into a stylized, rhythmic performance set on an industrial crane. The animation features a custom skeletal rig with inverse kinematics (IK) for precise footwork, expressive weight shifts and secondary motion, reactive props, and warm sunset lighting.
 
 <p align="center">
   <img src="imgs/clip1.gif" alt="Clip 1" width="32%" style="border-radius: 8px;" />
@@ -125,14 +125,14 @@ We translated the choreography into a stylized, rhythmic performance across an i
 </details>
 
 <details>
-<summary><h4>🏛️ My Museum Adventure: A Gamified Museum Guide <a href="https://github.com/SalvatoreGiugliano98/my-museum-adventure-main"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{My Museum Adventure: A Gamified Museum Guide}}$&nbsp; <a href="https://github.com/SalvatoreGiugliano98/my-museum-adventure-main"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=android&logoColor=white" alt="Jetpack Compose">
 </p>
 
-For the Human-Computer Interaction course at Politecnico di Torino, we created **My Museum Adventure**, an Android app that turns museum visits into themed interactive quests.
+For the Human-Computer Interaction course at Politecnico di Torino, we created **My Museum Adventure**, an Android app that turns museum visits into interactive, themed quests.
 
 Visitors choose an Adventure, Fantasy, or Sci-Fi storyline, then solve riddles to discover artworks and earn medals.
 
@@ -146,7 +146,7 @@ Visitors choose an Adventure, Fantasy, or Sci-Fi storyline, then solve riddles t
 </details>
 
 <details>
-<summary><h4>🕹️ 3D Modeling and Interactive Graphics Application <a href="https://github.com/SalvatoreGiugliano98/Computer-Graphics"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=jf31dyR1mW0"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{3D Modeling and Interactive Graphics Application}}$&nbsp; <a href="https://github.com/SalvatoreGiugliano98/Computer-Graphics"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=jf31dyR1mW0"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white" alt="C++">
@@ -154,9 +154,9 @@ Visitors choose an Adventure, Fantasy, or Sci-Fi storyline, then solve riddles t
   <img src="https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white" alt="Blender">
 </p>
 
-For the Computer Graphics course, we explored 3D rendering, modeling, and interactive visual computing through two complementary pieces.
+For the Computer Graphics course, we explored 3D rendering, modeling, and interactive visual computing through two complementary works.
 
-The project combines a real-time OpenGL game with a detailed Blender scene featuring physics-based simulation.
+The project pairs a real-time OpenGL game with a detailed Blender scene featuring physics-based simulation.
 
 - **Features:** Geometric transformations, scene-graph management, Phong/Blinn–Phong lighting, texture mapping, and custom shaders.
 
@@ -168,7 +168,7 @@ The project combines a real-time OpenGL game with a detailed Blender scene featu
 </details>
 
 <details>
-<summary><h4>📚 TaskLass: A Web Platform for School Assignments <a href="https://github.com/Frads01/progetto-webapp1"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{TaskLass: A Web Platform for School Assignments}}$&nbsp; <a href="https://github.com/Frads01/progetto-webapp1"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React">
@@ -176,7 +176,7 @@ The project combines a real-time OpenGL game with a detailed Blender scene featu
   <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" alt="Express">
 </p>
 
-For Web Applications 1, I built **TaskLass**, a full-stack platform that brings assignment creation, submissions, and grading online.
+For Web Applications 1, I built **TaskLass**, a full-stack platform for creating, submitting, and grading assignments online.
 
 - **For teachers and students:** Teachers create assignments for groups and grade submissions; students complete work and track their server-calculated GPA.
 - **Architecture:** A React and React Router frontend backed by a Node.js/Express service with authenticated REST APIs and session management.
@@ -189,7 +189,7 @@ For Web Applications 1, I built **TaskLass**, a full-stack platform that brings 
 </details>
 
 <details>
-<summary><h4>↔️ Low-Latency Multi-Platform Screen-Casting <a href="https://github.com/Frads01/pds-screencast"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{Low-Latency Multi-Platform Screen-Casting}}$&nbsp; <a href="https://github.com/Frads01/pds-screencast"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
@@ -198,13 +198,13 @@ For Web Applications 1, I built **TaskLass**, a full-stack platform that brings 
 
 For the System Programming course at Politecnico di Torino, I built a cross-platform Rust app for low-latency screen sharing over IPv4 multicast on Windows, macOS, and Linux. Its desktop interface is built with `egui`.
 
-- **Sender:** Choose an IP address, port, and monitor, then pause or stop sharing, blank the screen, draw annotations, or share a selected region using keyboard shortcuts. The app also handles monitor disconnections.
-- **Receiver:** Join a multicast session, leave when finished, or record the stream with FFmpeg.
+- **Sender:** Users choose an IP address, port, and monitor. Keyboard shortcuts let them pause or stop sharing, blank the screen, draw annotations, or share a selected region. The app also handles monitor disconnections.
+- **Receiver:** Users can join a multicast session, leave when finished, or record the stream with FFmpeg.
 
 </details>
 
 <details>
-<summary><h4>🧱 Embedded Quoridor on ARM Cortex-M3 <a href="https://github.com/Frads01/ase-quoridor"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h4></summary>
+<summary>$\Large\textsf{\textbf{Embedded Quoridor on ARM Cortex-M3}}$&nbsp; <a href="https://github.com/Frads01/ase-quoridor"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white" alt="C">
@@ -214,8 +214,8 @@ For the System Programming course at Politecnico di Torino, I built a cross-plat
 
 For the Computer Systems Architecture course at Politecnico di Torino, I implemented the board game Quoridor from scratch on an ARM Cortex-M3 using Keil µVision, C, and Assembly.
 
-- **Game logic:** A 13×13 board and recursive depth-first search (DFS) ensure that every wall placement leaves a valid path for each player.
-- **Hardware:** The game uses a GLCD and touch panel for visuals, joystick and buttons for input, and hardware timers for the 20-second turn clock and on-screen messages.
+- **Game logic:** The game uses a 13×13 board. A recursive depth-first search (DFS) ensures that every wall placement leaves each player a valid path.
+- **Hardware:** A GLCD with a touch panel handles visuals, a joystick and buttons handle input, and hardware timers drive the 20-second turn clock and on-screen messages.
 - **Game modes:** Play against an NPC that uses Dijkstra's algorithm, or connect two boards for head-to-head play over CAN bus with a handshake protocol.
 
 </details>
