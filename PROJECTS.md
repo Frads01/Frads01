@@ -3,12 +3,12 @@
 A selection of projects I built during my studies at PoliTO, both independently and in teams. Select a title to expand it.
 
 <details>
-<summary><b>Cognitive State Analysis in XR via BCIs — Master's Thesis</b>&nbsp; <a href="https://webthesis.biblio.polito.it/43576/"><img src="https://img.shields.io/badge/-4285F4?logo=Google+Docs&logoColor=white" align="absmiddle" alt="Polito Thesis Page"></a></summary>
+<summary><b>Cognitive State Analysis in XR via BCIs — Master's Thesis</b>&nbsp; <a href="https://webthesis.biblio.polito.it/43576/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googledocs&logoColor=white" align="absmiddle" alt="Polito Thesis Page"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
-  <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Unity-333333?style=for-the-badge&logo=unity&logoColor=white&labelColor=000000" alt="Unity">
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=196616" alt="C#">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=265277" alt="Python">
 </p>
 
 For my Master's thesis, I designed and developed a system to study users' cognitive states in Extended Reality (XR) using commercial EEG-based Brain-Computer Interface (BCI) devices.
@@ -21,12 +21,12 @@ After reviewing EEG/BCI technologies and relevant neurophysiological markers, I 
 </details>
 
 <details>
-<summary><b>Geometric and Neural Facial Verification</b>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/FaceVerification"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
+<summary><b>Geometric and Neural Facial Verification</b>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/FaceVerification"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
-  <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/AR_Foundation-000000?logo=apple&logoColor=white" alt="AR Foundation">
+  <img src="https://img.shields.io/badge/Unity-333333?style=for-the-badge&logo=unity&logoColor=white&labelColor=000000" alt="Unity">
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=196616" alt="C#">
+  <img src="https://img.shields.io/badge/AR_Foundation-333333?style=for-the-badge&logo=apple&logoColor=white&labelColor=000000" alt="AR Foundation">
 </p>
 
 We built an iOS app with Unity, C#, and AR Foundation to compare two facial verification approaches: **3D geometry** and **2D neural recognition**.
@@ -39,12 +39,12 @@ The app includes real-time face detection, a 3D facial viewer, side-by-side test
 </details>
 
 <details>
-<summary><b>DriveAcademyVR: A VR Driving School Simulator</b>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/DriveAcademyVR"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a> <a href="https://frads01.itch.io/drive-academy"><img src="https://img.shields.io/badge/-FA5C5C?logo=itch.io&logoColor=white" align="absmiddle" alt="itch.io"></a></summary>
+<summary><b>DriveAcademyVR: A VR Driving School Simulator</b>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/DriveAcademyVR"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a> <a href="https://frads01.itch.io/drive-academy"><img src="https://img.shields.io/badge/-FA5C5C?style=flat-square&logo=itch.io&logoColor=white" align="absmiddle" alt="itch.io"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
-  <img src="https://img.shields.io/badge/C%23-239120?logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/Meta_Quest_3-0081FB?logo=meta&logoColor=white" alt="Meta Quest 3">
+  <img src="https://img.shields.io/badge/Unity-333333?style=for-the-badge&logo=unity&logoColor=white&labelColor=000000" alt="Unity">
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=196616" alt="C#">
+  <img src="https://img.shields.io/badge/Meta_Quest_3-0081FB?style=for-the-badge&logo=meta&logoColor=white&labelColor=005AB0" alt="Meta Quest 3">
 </p>
 
 We developed **Drive Academy VR**, a driving-school simulator for **Meta Quest 3**. It gives learners a safe, immersive space to practice driving and traffic rules, with real-time voice guidance from a virtual instructor.
@@ -56,11 +56,11 @@ We paired realistic vehicle physics with an interactive cockpit where users oper
 </details>
 
 <details>
-<summary><b>Song Noise Reduction Without Clean Training Data</b>&nbsp; <a href="https://github.com/Frads01/mlvm-noise-remover"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
+<summary><b>Song Noise Reduction Without Clean Training Data</b>&nbsp; <a href="https://github.com/Frads01/mlvm-noise-remover"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=265277" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=A7351F" alt="PyTorch">
 </p>
 
 We built a deep-learning pipeline for denoising music without clean training targets, using a 20-layer Deep Complex U-Net (**DCUNet-20**).
@@ -73,11 +73,11 @@ Following the **Noise2Noise** approach, we trained the network on pairs of noisy
 </details>
 
 <details>
-<summary><b>Canoe Slalom Video Analytics</b>&nbsp; <a href="https://github.com/Frads01/ipcv-canoa"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
+<summary><b>Canoe Slalom Video Analytics</b>&nbsp; <a href="https://github.com/Frads01/ipcv-canoa"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=265277" alt="Python">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white&labelColor=402BA2" alt="OpenCV">
 </p>
 
 For the Image Processing and Computer Vision course at Politecnico di Torino, we built a Python and OpenCV system to analyze canoe slalom footage. It tracks the canoe and detects gates even in challenging footage, such as scenes with water reflections and camera movement.
@@ -89,10 +89,10 @@ For the Image Processing and Computer Vision course at Politecnico di Torino, we
 </details>
 
 <details>
-<summary><b>3D Computer Animation with Blender</b>&nbsp; <a href="https://youtu.be/uH2S92eg6BA"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" align="absmiddle" alt="YouTube"></a></summary>
+<summary><b>3D Computer Animation with Blender</b>&nbsp; <a href="https://youtu.be/uH2S92eg6BA"><img src="https://img.shields.io/badge/-FF0000?style=flat-square&logo=youtube&logoColor=white" align="absmiddle" alt="YouTube"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white" alt="Blender">
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white&labelColor=A25809" alt="Blender">
 </p>
 
 We created a 3D character animation in Blender, inspired by the crane-worker sequence in the [McVitie's "Sweeter Together" TV advert](https://www.youtube.com/watch?v=mSGbiOETgxA).
@@ -105,11 +105,11 @@ We adapted the choreography into a stylized, rhythmic performance set on an indu
 </details>
 
 <details>
-<summary><b>My Museum Adventure: A Gamified Museum Guide</b>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/my-museum-adventure-main"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
+<summary><b>My Museum Adventure: A Gamified Museum Guide</b>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/my-museum-adventure-main"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=android&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=5939B3" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=android&logoColor=white&labelColor=2E5DAB" alt="Jetpack Compose">
 </p>
 
 For the Human-Computer Interaction course at Politecnico di Torino, we created **My Museum Adventure**, an Android app that turns museum visits into interactive, themed quests. Visitors choose an Adventure, Fantasy, or Sci-Fi storyline, then solve riddles to discover artworks and earn medals.
@@ -121,12 +121,12 @@ For the Human-Computer Interaction course at Politecnico di Torino, we created *
 </details>
 
 <details>
-<summary><b>3D Modeling and Interactive Graphics Application</b>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/Computer-Graphics"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=jf31dyR1mW0"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" align="absmiddle" alt="YouTube"></a></summary>
+<summary><b>3D Modeling and Interactive Graphics Application</b>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/Computer-Graphics"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=jf31dyR1mW0"><img src="https://img.shields.io/badge/-FF0000?style=flat-square&logo=youtube&logoColor=white" align="absmiddle" alt="YouTube"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/OpenGL-5586A4?logo=opengl&logoColor=white" alt="OpenGL">
-  <img src="https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white" alt="Blender">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=003E6D" alt="C++">
+  <img src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white&labelColor=3B5E73" alt="OpenGL">
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white&labelColor=A25809" alt="Blender">
 </p>
 
 For the Computer Graphics course, we explored 3D rendering, modeling, and interactive visual computing through two complementary works. The project pairs a real-time OpenGL game with a detailed Blender scene featuring physics-based simulation.
@@ -138,12 +138,12 @@ For the Computer Graphics course, we explored 3D rendering, modeling, and intera
 </details>
 
 <details>
-<summary><b>TaskLass: A Web Platform for School Assignments</b>&nbsp; <a href="https://github.com/Frads01/progetto-webapp1"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
+<summary><b>TaskLass: A Web Platform for School Assignments</b>&nbsp; <a href="https://github.com/Frads01/progetto-webapp1"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white&labelColor=20232A" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=246B24" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-333333?style=for-the-badge&logo=express&logoColor=white&labelColor=000000" alt="Express">
 </p>
 
 For Web Applications 1, I built **TaskLass**, a full-stack platform for creating, submitting, and grading assignments online.
@@ -156,11 +156,11 @@ For Web Applications 1, I built **TaskLass**, a full-stack platform for creating
 </details>
 
 <details>
-<summary><b>Low-Latency Multi-Platform Screen-Casting</b>&nbsp; <a href="https://github.com/Frads01/pds-screencast"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
+<summary><b>Low-Latency Multi-Platform Screen-Casting</b>&nbsp; <a href="https://github.com/Frads01/pds-screencast"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white" alt="FFmpeg">
+  <img src="https://img.shields.io/badge/Rust-333333?style=for-the-badge&logo=rust&logoColor=white&labelColor=000000" alt="Rust">
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white&labelColor=005406" alt="FFmpeg">
 </p>
 
 For the System Programming course at Politecnico di Torino, I built a cross-platform Rust app for low-latency screen sharing over IPv4 multicast on Windows, macOS, and Linux. Its desktop interface is built with `egui`.
@@ -169,12 +169,12 @@ For the System Programming course at Politecnico di Torino, I built a cross-plat
 </details>
 
 <details>
-<summary><b>Embedded Quoridor on ARM Cortex-M3</b>&nbsp; <a href="https://github.com/Frads01/ase-quoridor"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
+<summary><b>Embedded Quoridor on ARM Cortex-M3</b>&nbsp; <a href="https://github.com/Frads01/ase-quoridor"><img src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white" align="absmiddle" alt="GitHub"></a></summary>
 <br>
 <p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/Assembly-654FF0" alt="Assembly">
-  <img src="https://img.shields.io/badge/ARM_Cortex--M3-00979D?logo=arm&logoColor=white" alt="ARM Cortex-M3">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white&labelColor=65707C" alt="C">
+  <img src="https://img.shields.io/badge/Assembly-654FF0?style=for-the-badge&labelColor=4737A8&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTYgNmgxMnYxMkg2ek04IDJoMnYzSDh6TTE0IDJoMnYzaC0yek04IDE5aDJ2M0g4ek0xNCAxOWgydjNoLTJ6TTIgOGgzdjJIMnpNMiAxNGgzdjJIMnpNMTkgOGgzdjJoLTN6TTE5IDE0aDN2MmgtM3oiLz48L3N2Zz4%3D" alt="Assembly">
+  <img src="https://img.shields.io/badge/ARM_Cortex--M3-00979D?style=for-the-badge&logo=arm&logoColor=white&labelColor=006A6E" alt="ARM Cortex-M3">
 </p>
 
 For the Computer Systems Architecture course at Politecnico di Torino, I implemented the board game Quoridor from scratch on an ARM Cortex-M3 using Keil µVision, C, and Assembly.
