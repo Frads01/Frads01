@@ -1,12 +1,9 @@
 # 🚀 Featured Projects
 
-Here's a selection of projects I've built independently and with teammates during my studies at PoliTO.
+A selection of projects I've developed independently and with teammates during my studies at PoliTO.
 
-
-
-<a id="xr-bci-thesis"></a>
 <details>
-<summary><h3>🧠 Cognitive State Analysis in XR via BCIs — Master's Thesis <a href="https://webthesis.biblio.polito.it/43576/"><img src="https://img.shields.io/badge/-4285F4?logo=Google+Docs&logoColor=white" alt="Polito Thesis Page"></a></h3></summary>
+<summary><strong>🧠 Cognitive State Analysis in XR via BCIs — Master's Thesis</strong> <a href="https://webthesis.biblio.polito.it/43576/"><img src="https://img.shields.io/badge/-4285F4?logo=Google+Docs&logoColor=white" alt="Polito Thesis Page"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -26,9 +23,8 @@ After reviewing EEG/BCI technologies and relevant neurophysiological markers, I 
 </p>
 </details>
 
-<a id="facial-verification"></a>
 <details>
-<summary><h3>👀 Geometric and Neural Facial Verification <a href="https://github.com/SalvatoreGiugliano98/FaceVerification"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
+<summary><strong>👀 Geometric and Neural Facial Verification</strong> <a href="https://github.com/SalvatoreGiugliano98/FaceVerification"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -47,13 +43,10 @@ The app includes real-time face detection, a 3D facial viewer, side-by-side test
   <img src="imgs/sg3d.bmp" alt="Facial Verification Preview" width="100%" style="border-radius: 8px;" />
 </p>
 
----
-
 </details>
 
-<a id="driveacademyvr"></a>
 <details>
-<summary><h3>🚗 DriveAcademyVR: A VR Driving School Simulator <a href="https://github.com/SalvatoreGiugliano98/DriveAcademyVR"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://frads01.itch.io/drive-academy"><img src="https://img.shields.io/badge/-FA5C5C?logo=itch.io&logoColor=white" alt="itch.io"></a></h3></summary>
+<summary><strong>🚗 DriveAcademyVR: A VR Driving School Simulator</strong> <a href="https://github.com/SalvatoreGiugliano98/DriveAcademyVR"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://frads01.itch.io/drive-academy"><img src="https://img.shields.io/badge/-FA5C5C?logo=itch.io&logoColor=white" alt="itch.io"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -61,22 +54,19 @@ The app includes real-time face detection, a 3D facial viewer, side-by-side test
   <img src="https://img.shields.io/badge/Meta_Quest_3-0081FB?logo=meta&logoColor=white" alt="Meta Quest 3">
 </p>
 
-We developed **Drive Academy VR**, a driving-school simulator for **Meta Quest 3** that gives learners a safe, immersive space to practise driving and traffic rules with real-time voice guidance from a virtual instructor.
+We developed **Drive Academy VR**, a driving-school simulator for **Meta Quest 3** that gives learners a safe, immersive space to practice driving and traffic rules with real-time voice guidance from a virtual instructor.
 
-We paired realistic vehicle physics with an interactive cockpit, where users operate the steering wheel, gear shift, indicators, handbrake, and seatbelt. A dashboard-integrated interface supports the experience, while a city environment with traffic and pedestrians lets the app track performance and give visual, audio, and haptic feedback. An introductory tutorial helps new drivers get started.
+We paired realistic vehicle physics with an interactive cockpit, where users operate the steering wheel, gear shift, indicators, handbrake, and seatbelt. A dashboard-integrated interface supports the experience, while a city environment with traffic and pedestrians lets the app track performance and provide visual, audio, and haptic feedback. An introductory tutorial helps new drivers get started.
 
 <p align="center">
   <img src="imgs/driveacademy_examp.png" alt="DriveAcademyVR Preview 1" width="49%" style="border-radius: 6px;" />
   <img src="imgs/driveacademy_examp3.png" alt="DriveAcademyVR Preview 2" width="49%" style="border-radius: 6px;" />
 </p>
 
----
-
 </details>
 
-<a id="noise-reduction"></a>
 <details>
-<summary><h3>🎵 Song Noise Reduction Without Clean Training Data <a href="https://github.com/Frads01/mlvm-noise-remover"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
+<summary><strong>🎵 Song Noise Reduction Without Clean Training Data</strong> <a href="https://github.com/Frads01/mlvm-noise-remover"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -94,13 +84,10 @@ Following the **Noise2Noise** approach, we trained the network on pairs of noisy
   <img src="imgs/dcunet20.png" alt="Noise Reduction Spectrogram" width="100%" style="border-radius: 8px;" />
 </p>
 
----
-
 </details>
 
-<a id="canoa-slalom"></a>
 <details>
-<summary><h3>📹 Canoe Slalom Video Analytics <a href="https://github.com/Frads01/ipcv-canoa"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
+<summary><strong>📹 Canoe Slalom Video Analytics</strong> <a href="https://github.com/Frads01/ipcv-canoa"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -116,13 +103,10 @@ For the Image Processing and Computer Vision course at Politecnico di Torino, we
   <img src="imgs/CanoaSlalom.png" alt="Canoa Slalom Preview" width="100%" style="border-radius: 8px;" />
 </p>
 
----
-
 </details>
 
-<a id="computer-animation"></a>
 <details>
-<summary><h3>🚶‍➡️ 3D Computer Animation with Blender <a href="https://youtu.be/uH2S92eg6BA"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></h3></summary>
+<summary><strong>🚶‍➡️ 3D Computer Animation with Blender</strong> <a href="https://youtu.be/uH2S92eg6BA"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white" alt="Blender">
@@ -138,13 +122,10 @@ We translated the choreography into a stylized, rhythmic performance across an i
   <img src="imgs/clip3.gif" alt="Clip 3" width="32%" style="border-radius: 8px;" />
 </p>
 
----
-
 </details>
 
-<a id="museum-adventure"></a>
 <details>
-<summary><h3>🏛️ My Museum Adventure: A Gamified Museum Guide <a href="https://github.com/SalvatoreGiugliano98/my-museum-adventure-main"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
+<summary><strong>🏛️ My Museum Adventure: A Gamified Museum Guide</strong> <a href="https://github.com/SalvatoreGiugliano98/my-museum-adventure-main"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
@@ -162,13 +143,10 @@ Visitors choose an Adventure, Fantasy, or Sci-Fi storyline, then solve riddles t
   <img src="imgs/MyMuseumAdventure.png" alt="My Museum Adventure Preview" width="100%" style="border-radius: 8px;" />
 </p>
 
----
-
 </details>
 
-<a id="computer-graphics"></a>
 <details>
-<summary><h3>🕹️ 3D Modeling and Interactive Graphics Application <a href="https://github.com/SalvatoreGiugliano98/Computer-Graphics"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=jf31dyR1mW0"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></h3></summary>
+<summary><strong>🕹️ 3D Modeling and Interactive Graphics Application</strong> <a href="https://github.com/SalvatoreGiugliano98/Computer-Graphics"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=jf31dyR1mW0"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white" alt="C++">
@@ -187,13 +165,10 @@ The project combines a real-time OpenGL game with a detailed Blender scene featu
   <img src="imgs/compGraphicsGame.bmp" alt="Game Scene Preview" width="49%" style="border-radius: 8px;" />
 </p>
 
----
-
 </details>
 
-<a id="tasklass"></a>
 <details>
-<summary><h3>📚 TaskLass: A Web Platform for School Assignments <a href="https://github.com/Frads01/progetto-webapp1"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
+<summary><strong>📚 TaskLass: A Web Platform for School Assignments</strong> <a href="https://github.com/Frads01/progetto-webapp1"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React">
@@ -211,13 +186,10 @@ For Web Applications 1, I built **TaskLass**, a full-stack platform that brings 
   <img src="imgs/screenshot-1751640190460.png" alt="TaskLass Web App Preview" width="100%" style="border-radius: 8px;" />
 </p>
 
----
-
 </details>
 
-<a id="screen-casting"></a>
 <details>
-<summary><h3>↔️ Low-Latency Multi-Platform Screen-Casting <a href="https://github.com/Frads01/pds-screencast"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
+<summary><strong>↔️ Low-Latency Multi-Platform Screen-Casting</strong> <a href="https://github.com/Frads01/pds-screencast"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
@@ -229,13 +201,10 @@ For the System Programming course at Politecnico di Torino, I built a cross-plat
 - **Sender:** Choose an IP address, port, and monitor, then pause or stop sharing, blank the screen, draw annotations, or share a selected region using keyboard shortcuts. The app also handles monitor disconnections.
 - **Receiver:** Join a multicast session, leave when finished, or record the stream with FFmpeg.
 
----
-
 </details>
 
-<a id="quoridor"></a>
 <details>
-<summary><h3>🧱 Embedded Quoridor on ARM Cortex-M3 <a href="https://github.com/Frads01/ase-quoridor"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></h3></summary>
+<summary><strong>🧱 Embedded Quoridor on ARM Cortex-M3</strong> <a href="https://github.com/Frads01/ase-quoridor"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
 
 <p>
   <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white" alt="C">

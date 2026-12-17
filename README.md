@@ -23,11 +23,11 @@
 
 <div>
 
-## About me!
+## About
 
-Hi! I'm a Master's student in Computer Engineering at **Politecnico di Torino**, specializing in **Computer Graphics & Multimedia**.
+I'm a Master's student in Computer Engineering at **Politecnico di Torino**, specializing in **Computer Graphics & Multimedia**.
 
-### ✨ Areas I'm curious about
+### ✨ Areas of Interest
 
 - 🥽 **Extended, Augmented & Virtual Reality**
 - 🎨 **3D Graphics & Modeling**
@@ -37,17 +37,17 @@ Hi! I'm a Master's student in Computer Engineering at **Politecnico di Torino**,
 
 ### 🎓 Education
 
-- **MSc in Computer Engineering — Computer Graphics & Multimedia**, *Politecnico di Torino (2023 – 2026)*
-- **BSc in Computer Engineering**, *Politecnico di Torino (2020 – 2023)*
+- **MSc in Computer Engineering — Computer Graphics & Multimedia**, *Politecnico di Torino (2023–2026)*
+- **BSc in Computer Engineering**, *Politecnico di Torino (2020–2023)*
 
 ## 🚀 Projects
 
-Here are a few projects I've contributed to:
+Selected projects I've worked on:
 
-- **🧠 Cognitive State Analysis in XR — Master's Thesis:** An exploration of cognitive states in immersive experiences.
+- **🧠 Cognitive State Analysis in XR — Master's Thesis:** Studying cognitive states in immersive experiences.
 - **🚗 DriveAcademyVR:** A virtual driving experience designed to make practice engaging.
-- **🎵 Music Noise Reduction:** A project exploring ways to make music sound clearer.
-- **🕹️ 3D Modeling and Interactive Graphics:** An interactive 3D application that brings a modeled scene and game together.
+- **🎵 Music Noise Reduction:** Exploring ways to make music sound clearer.
+- **🕹️ 3D Modeling and Interactive Graphics:** An interactive 3D application combining a modeled scene and a game.
 
 <p align="center">
   <a href="PROJECTS.md"><img src="https://img.shields.io/badge/Explore%20my%20projects-3399FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects"></a>
