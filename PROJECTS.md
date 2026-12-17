@@ -3,7 +3,8 @@
 A selection of projects I built during my studies at PoliTO, both independently and in teams. Select a title to expand it.
 
 <details>
-<summary>$\Large\textsf{\textbf{Cognitive State Analysis in XR via BCIs — Master's Thesis}}$&nbsp; <a href="https://webthesis.biblio.polito.it/43576/"><img src="https://img.shields.io/badge/-4285F4?logo=Google+Docs&logoColor=white" alt="Polito Thesis Page"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/cognitive-state-analysis-in-xr-via-bcis-master-s-thesis-dark.svg"><img src="imgs/titles/cognitive-state-analysis-in-xr-via-bcis-master-s-thesis-light.svg" alt="Cognitive State Analysis in XR via BCIs — Master&#x27;s Thesis" align="absmiddle"></picture>&nbsp; <a href="https://webthesis.biblio.polito.it/43576/"><img src="https://img.shields.io/badge/-4285F4?logo=Google+Docs&logoColor=white" alt="Polito Thesis Page"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -24,7 +25,8 @@ After reviewing EEG/BCI technologies and relevant neurophysiological markers, I 
 </details>
 
 <details>
-<summary>$\Large\textsf{\textbf{Geometric and Neural Facial Verification}}$&nbsp; <a href="https://github.com/SalvatoreGiugliano98/FaceVerification"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/geometric-and-neural-facial-verification-dark.svg"><img src="imgs/titles/geometric-and-neural-facial-verification-light.svg" alt="Geometric and Neural Facial Verification" align="absmiddle"></picture>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/FaceVerification"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -46,7 +48,8 @@ The app includes real-time face detection, a 3D facial viewer, side-by-side test
 </details>
 
 <details>
-<summary>$\Large\textsf{\textbf{DriveAcademyVR: A VR Driving School Simulator}}$&nbsp; <a href="https://github.com/SalvatoreGiugliano98/DriveAcademyVR"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://frads01.itch.io/drive-academy"><img src="https://img.shields.io/badge/-FA5C5C?logo=itch.io&logoColor=white" alt="itch.io"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/driveacademyvr-a-vr-driving-school-simulator-dark.svg"><img src="imgs/titles/driveacademyvr-a-vr-driving-school-simulator-light.svg" alt="DriveAcademyVR: A VR Driving School Simulator" align="absmiddle"></picture>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/DriveAcademyVR"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://frads01.itch.io/drive-academy"><img src="https://img.shields.io/badge/-FA5C5C?logo=itch.io&logoColor=white" alt="itch.io"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" alt="Unity">
@@ -66,7 +69,8 @@ We paired realistic vehicle physics with an interactive cockpit where users oper
 </details>
 
 <details>
-<summary>$\Large\textsf{\textbf{Song Noise Reduction Without Clean Training Data}}$&nbsp; <a href="https://github.com/Frads01/mlvm-noise-remover"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/song-noise-reduction-without-clean-training-data-dark.svg"><img src="imgs/titles/song-noise-reduction-without-clean-training-data-light.svg" alt="Song Noise Reduction Without Clean Training Data" align="absmiddle"></picture>&nbsp; <a href="https://github.com/Frads01/mlvm-noise-remover"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -87,7 +91,8 @@ Following the **Noise2Noise** approach, we trained the network on pairs of noisy
 </details>
 
 <details>
-<summary>$\Large\textsf{\textbf{Canoe Slalom Video Analytics}}$&nbsp; <a href="https://github.com/Frads01/ipcv-canoa"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/canoe-slalom-video-analytics-dark.svg"><img src="imgs/titles/canoe-slalom-video-analytics-light.svg" alt="Canoe Slalom Video Analytics" align="absmiddle"></picture>&nbsp; <a href="https://github.com/Frads01/ipcv-canoa"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -106,7 +111,8 @@ For the Image Processing and Computer Vision course at Politecnico di Torino, we
 </details>
 
 <details>
-<summary>$\Large\textsf{\textbf{3D Computer Animation with Blender}}$&nbsp; <a href="https://youtu.be/uH2S92eg6BA"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/3d-computer-animation-with-blender-dark.svg"><img src="imgs/titles/3d-computer-animation-with-blender-light.svg" alt="3D Computer Animation with Blender" align="absmiddle"></picture>&nbsp; <a href="https://youtu.be/uH2S92eg6BA"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white" alt="Blender">
@@ -125,7 +131,8 @@ We adapted the choreography into a stylized, rhythmic performance set on an indu
 </details>
 
 <details>
-<summary>$\Large\textsf{\textbf{My Museum Adventure: A Gamified Museum Guide}}$&nbsp; <a href="https://github.com/SalvatoreGiugliano98/my-museum-adventure-main"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/my-museum-adventure-a-gamified-museum-guide-dark.svg"><img src="imgs/titles/my-museum-adventure-a-gamified-museum-guide-light.svg" alt="My Museum Adventure: A Gamified Museum Guide" align="absmiddle"></picture>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/my-museum-adventure-main"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
@@ -146,7 +153,8 @@ Visitors choose an Adventure, Fantasy, or Sci-Fi storyline, then solve riddles t
 </details>
 
 <details>
-<summary>$\Large\textsf{\textbf{3D Modeling and Interactive Graphics Application}}$&nbsp; <a href="https://github.com/SalvatoreGiugliano98/Computer-Graphics"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=jf31dyR1mW0"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/3d-modeling-and-interactive-graphics-application-dark.svg"><img src="imgs/titles/3d-modeling-and-interactive-graphics-application-light.svg" alt="3D Modeling and Interactive Graphics Application" align="absmiddle"></picture>&nbsp; <a href="https://github.com/SalvatoreGiugliano98/Computer-Graphics"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=jf31dyR1mW0"><img src="https://img.shields.io/badge/-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white" alt="C++">
@@ -168,7 +176,8 @@ The project pairs a real-time OpenGL game with a detailed Blender scene featurin
 </details>
 
 <details>
-<summary>$\Large\textsf{\textbf{TaskLass: A Web Platform for School Assignments}}$&nbsp; <a href="https://github.com/Frads01/progetto-webapp1"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/tasklass-a-web-platform-for-school-assignments-dark.svg"><img src="imgs/titles/tasklass-a-web-platform-for-school-assignments-light.svg" alt="TaskLass: A Web Platform for School Assignments" align="absmiddle"></picture>&nbsp; <a href="https://github.com/Frads01/progetto-webapp1"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React">
@@ -189,7 +198,8 @@ For Web Applications 1, I built **TaskLass**, a full-stack platform for creating
 </details>
 
 <details>
-<summary>$\Large\textsf{\textbf{Low-Latency Multi-Platform Screen-Casting}}$&nbsp; <a href="https://github.com/Frads01/pds-screencast"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/low-latency-multi-platform-screen-casting-dark.svg"><img src="imgs/titles/low-latency-multi-platform-screen-casting-light.svg" alt="Low-Latency Multi-Platform Screen-Casting" align="absmiddle"></picture>&nbsp; <a href="https://github.com/Frads01/pds-screencast"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
@@ -204,7 +214,8 @@ For the System Programming course at Politecnico di Torino, I built a cross-plat
 </details>
 
 <details>
-<summary>$\Large\textsf{\textbf{Embedded Quoridor on ARM Cortex-M3}}$&nbsp; <a href="https://github.com/Frads01/ase-quoridor"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="imgs/titles/embedded-quoridor-on-arm-cortex-m3-dark.svg"><img src="imgs/titles/embedded-quoridor-on-arm-cortex-m3-light.svg" alt="Embedded Quoridor on ARM Cortex-M3" align="absmiddle"></picture>&nbsp; <a href="https://github.com/Frads01/ase-quoridor"><img src="https://img.shields.io/badge/-181717?logo=github&logoColor=white" alt="GitHub"></a></summary>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white" alt="C">

@@ -29,29 +29,25 @@ I'm a Master's student in Computer Engineering at **Politecnico di Torino**, spe
 
 ### Areas of Interest
 
-| | |
-|:--|:--|
-| 🥽 **Extended, Augmented & Virtual Reality** | 🎨 **3D Graphics & Modeling** |
-| 👁️ **Computer Vision & Image Processing** | 🎵 **Audio & Signal Processing** |
-| 🤖 **Machine Learning for Vision and Multimedia** | |
+- 🥽 **Extended, Augmented & Virtual Reality**
+- 🎨 **3D Graphics & Modeling**
+- 👁️ **Computer Vision & Image Processing**
+- 🎵 **Audio & Signal Processing**
+- 🤖 **Machine Learning for Vision and Multimedia**
 
 ### Education
 
-| Degree | Institution | Years |
-|:--|:--|:--:|
-| **MSc in Computer Engineering** (Computer Graphics & Multimedia) | *Politecnico di Torino* | 2023 – 2026 |
-| **BSc in Computer Engineering** | *Politecnico di Torino* | 2020 – 2023 |
+- **MSc in Computer Engineering — Computer Graphics & Multimedia**, *Politecnico di Torino (2023 – 2026)*
+- **BSc in Computer Engineering**, *Politecnico di Torino (2020 – 2023)*
 
 ## Projects
 
 Here are some of the projects I've contributed to:
 
-| Project | Overview |
-|:--|:--|
-| **Cognitive State Analysis in XR** (Master's Thesis) | A study of cognitive states during immersive experiences. |
-| **DriveAcademyVR** | A virtual driving experience that makes practice engaging. |
-| **Music Noise Reduction** | An exploration of ways to make music sound clearer. |
-| **3D Modeling and Interactive Graphics** | An interactive 3D application that combines a modeled scene and a game. |
+- **Cognitive State Analysis in XR (Master's Thesis):** A study of cognitive states during immersive experiences.
+- **DriveAcademyVR:** A virtual driving experience that makes practice engaging.
+- **Music Noise Reduction:** An exploration of ways to make music sound clearer.
+- **3D Modeling and Interactive Graphics:** An interactive 3D application that combines a modeled scene and a game.
 
 <p align="center">
   <a href="PROJECTS.md"><img src="https://img.shields.io/badge/Explore%20my%20projects-3399FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects"></a>
