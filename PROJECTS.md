@@ -3,7 +3,7 @@
 A selection of projects I built during my studies at PoliTO, both independently and in teams. Select a title to expand it.
 
 <details>
-<summary><b>Cognitive State Analysis in XR via BCIs — Master's Thesis</b>&nbsp; <a href="https://webthesis.biblio.polito.it/43576/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googledocs&logoColor=white" align="absmiddle" alt="Polito Thesis Page"></a></summary>
+<summary><b>Cognitive State Analysis in XR via BCIs [Master Thesis Project]</b>&nbsp; <a href="https://webthesis.biblio.polito.it/43576/"><img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googledocs&logoColor=white" align="absmiddle" alt="Polito Thesis Page"></a></summary>
 <br>
 <p>
   <img src="https://img.shields.io/badge/Unity-333333?style=for-the-badge&logo=unity&logoColor=white&labelColor=000000" alt="Unity">
